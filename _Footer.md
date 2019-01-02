@@ -1,1 +1,1 @@
-![Ultramax II](https://i.imgur.com/Fe3rbqD.jpg)
+Coming soon
